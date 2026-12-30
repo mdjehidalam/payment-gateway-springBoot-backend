@@ -1,0 +1,3 @@
+RAZORPAY_KEY_ID=rzx-xxxxxxxxxxxxxxxxx
+RAZORPAY_SECRET=Gnxxxxxxxxxxxxxxxxxxxxxxx
+FRONTEND_URL=https:/xxxxxxxxxxxxxxxxxxxx
